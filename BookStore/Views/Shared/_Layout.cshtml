@@ -1,0 +1,68 @@
+﻿<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>@ViewData["Title"] - خانه کتاب</title>
+    <link href="https://cdn.jsdelivr.net/gh/rastikerdar/vazir-font/dist/font-face.css" rel="stylesheet">
+    <style>
+        body {
+            font-family: "Vazir", sans-serif;
+            margin: 0;
+            padding: 0;
+            background-color: #f5f7fa;
+        }
+
+        header {
+            background: white;
+            padding: 15px;
+            text-align: right;
+            margin-top: 10px;
+            box-shadow: 6px 4px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        nav {
+            display: flex;
+            gap: 20px; 
+        }
+
+        nav a {
+            text-decoration: none;
+            color: #131f6c; 
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #b4b4b4;
+        }
+        footer {
+            background: #1e3a8a;
+            padding: 15px;
+            text-align: center;
+            margin-top: 80px;
+            color: white;
+        }
+
+        main {
+            min-height: 200px;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <nav>
+            <a href="/Home/Index">خانه</a>
+            <a href="/Book/Create">افزودن کتاب</a>
+            <a href="/Book/ShowListBook">لیست کتاب ها</a>
+        </nav>
+    </header>
+
+    <main>
+        @RenderBody()
+    </main>
+
+    <footer>
+        <p>خانه کتاب - منبع آموزش و مطالعه</p>
+    </footer>
+</body>
+</html>
