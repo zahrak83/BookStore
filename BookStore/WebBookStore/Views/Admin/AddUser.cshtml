@@ -1,0 +1,28 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<section class="admin-form">
+    <h2>➕ افزودن کاربر جدید</h2>
+
+    <form asp-action="AddUser" method="post">
+        <label>نام کامل:</label>
+        <input type="text" name="FullName" required />
+
+        <label>نام کاربری:</label>
+        <input type="text" name="UserName" required />
+
+        <label>رمز عبور:</label>
+        <input type="password" name="Password" required />
+
+        <label>نقش کاربر:</label>
+        <select name="Role">
+            <option value="User">کاربر عادی</option>
+            <option value="Admin">مدیر</option>
+        </select>
+
+        <div class="form-actions">
+            <button type="submit" class="btn-login">ثبت کاربر</button>
+        </div>
+    </form>
+</section>

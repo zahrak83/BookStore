@@ -1,0 +1,35 @@
+﻿@model List<BookStore.Domain.Core.Entities.User>
+
+@{
+    ViewData["Title"] = "مدیریت کاربران";
+}
+
+<div class="container">
+    <h2>👤 مدیریت کاربران</h2>
+
+    <a asp-action="Add" class="left-menu btn-login">➕ افزودن کاربر جدید</a>
+
+    <table class="admin-table">
+        <thead>
+            <tr>
+                <th>نام</th>
+                <th>ایمیل</th>
+                <th>نقش</th>
+                <th>عملیات</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var u in Model)
+            {
+                <tr>
+                    <td>@u.FullName</td>
+                    <td>@u.Role</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@u.Id">✏️ ویرایش</a> |
+                        <a asp-action="Delete" asp-route-id="@u.Id">🗑 حذف</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

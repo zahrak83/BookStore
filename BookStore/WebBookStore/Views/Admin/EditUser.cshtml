@@ -1,0 +1,33 @@
+﻿@using BookStore.Domain.Core.Enums
+@model BookStore.Domain.Core.Entities.User
+
+@{
+    Layout = "_Layout";
+}
+
+<section class="admin-form">
+    <h2>✏️ ویرایش کاربر</h2>
+
+    <form asp-action="EditUser" method="post">
+        <input type="hidden" name="Id" value="@Model.Id" />
+
+        <label>نام کامل:</label>
+        <input type="text" name="FullName" value="@Model.FullName" required />
+
+        <label>نام کاربری:</label>
+        <input type="text" name="UserName" value="@Model.Username" required />
+
+        <label>رمز عبور جدید (اختیاری):</label>
+        <input type="password" name="Password" placeholder="در صورت تغییر وارد کنید" />
+
+        <label>نقش کاربر:</label>
+        <select name="Role">
+            <option value="Customer" selected="@(Model.Role == RoleEnum.Customer)">کاربر عادی</option>
+            <option value="Admin" selected="@(Model.Role == RoleEnum.Admin)">مدیر</option>
+        </select>
+
+        <div class="form-actions">
+            <button type="submit" class="btn-login">ویرایش</button>
+        </div>
+    </form>
+</section>

@@ -1,0 +1,19 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<section class="admin-form">
+    <h2>➕ افزودن دسته‌بندی</h2>
+
+    <form asp-action="AddCategory" method="post" enctype="multipart/form-data">
+        <label>نام دسته‌بندی:</label>
+        <input type="text" name="Name" required />
+
+        <label>عکس:</label>
+        <input type="file" name="ImageFile" accept="image/*" required />
+
+        <div class="form-actions">
+            <button type="submit" class="btn-login">ثبت دسته‌بندی</button>
+        </div>
+    </form>
+</section>

@@ -1,0 +1,16 @@
+E:\c#\HW-18\BookStore\BookStore.Services.Core\bin\Debug\net8.0\BookStore.Domain.Service.deps.json
+E:\c#\HW-18\BookStore\BookStore.Services.Core\bin\Debug\net8.0\BookStore.Domain.Service.dll
+E:\c#\HW-18\BookStore\BookStore.Services.Core\bin\Debug\net8.0\BookStore.Domain.Service.pdb
+E:\c#\HW-18\BookStore\BookStore.Services.Core\bin\Debug\net8.0\BookStore.Domain.Core.dll
+E:\c#\HW-18\BookStore\BookStore.Services.Core\bin\Debug\net8.0\BookStore.Domain.Core.pdb
+E:\c#\HW-18\BookStore\BookStore.Services.Core\obj\Debug\net8.0\BookStore.Domain.Service.csproj.AssemblyReference.cache
+E:\c#\HW-18\BookStore\BookStore.Services.Core\obj\Debug\net8.0\BookStore.Domain.Service.GeneratedMSBuildEditorConfig.editorconfig
+E:\c#\HW-18\BookStore\BookStore.Services.Core\obj\Debug\net8.0\BookStore.Domain.Service.AssemblyInfoInputs.cache
+E:\c#\HW-18\BookStore\BookStore.Services.Core\obj\Debug\net8.0\BookStore.Domain.Service.AssemblyInfo.cs
+E:\c#\HW-18\BookStore\BookStore.Services.Core\obj\Debug\net8.0\BookStore.Domain.Service.csproj.CoreCompileInputs.cache
+E:\c#\HW-18\BookStore\BookStore.Services.Core\obj\Debug\net8.0\BookStore.Domain.Service.sourcelink.json
+E:\c#\HW-18\BookStore\BookStore.Services.Core\obj\Debug\net8.0\BookStor.E563C53C.Up2Date
+E:\c#\HW-18\BookStore\BookStore.Services.Core\obj\Debug\net8.0\BookStore.Domain.Service.dll
+E:\c#\HW-18\BookStore\BookStore.Services.Core\obj\Debug\net8.0\refint\BookStore.Domain.Service.dll
+E:\c#\HW-18\BookStore\BookStore.Services.Core\obj\Debug\net8.0\BookStore.Domain.Service.pdb
+E:\c#\HW-18\BookStore\BookStore.Services.Core\obj\Debug\net8.0\ref\BookStore.Domain.Service.dll

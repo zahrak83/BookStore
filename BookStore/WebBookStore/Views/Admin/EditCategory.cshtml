@@ -1,0 +1,23 @@
+﻿@using BookStore.Domain.Core.Entities
+
+@{
+    Layout = "_Layout";
+}
+
+<section class="admin-form">
+    <h2>✏️ ویرایش دسته‌بندی</h2>
+
+    <form asp-action="EditCategory" method="post" enctype="multipart/form-data">
+        <input type="hidden" name="Id" value="@Model.Id" />
+
+        <label>نام دسته‌بندی:</label>
+        <input type="text" name="Name" value="@Model.Name" required />
+
+        <label>عکس جدید (اختیاری):</label>
+        <input type="file" name="ImageFile" accept="image/*" />
+
+        <div class="form-actions">
+            <button type="submit" class="btn-login">ویرایش</button>
+        </div>
+    </form>
+</section>

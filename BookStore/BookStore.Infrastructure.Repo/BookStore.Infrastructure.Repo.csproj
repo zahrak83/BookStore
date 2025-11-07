@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\BookStore.Domain.Core\BookStore.Domain.Core.csproj" />
+    <ProjectReference Include="..\Infrastructure\BookStore.Infrastructure.Database.csproj" />
+  </ItemGroup>
+
+</Project>

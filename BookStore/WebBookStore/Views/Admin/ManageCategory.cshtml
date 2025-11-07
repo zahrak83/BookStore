@@ -1,0 +1,32 @@
+﻿@model List<BookStore.Domain.Core.Entities.Category>
+
+@{
+    ViewData["Title"] = "مدیریت دسته‌بندی‌ها";
+}
+
+<div class="container">
+    <h2>📂 مدیریت دسته‌بندی‌ها</h2>
+
+    <a asp-action="Add" class="left-menu btn-login">➕ افزودن دسته‌بندی</a>
+
+    <table class="admin-table">
+        <thead>
+            <tr>
+                <th>نام دسته‌بندی</th>
+                <th>عملیات</th>
+            </tr>
+        </thead>
+        <tbody>
+            @foreach (var c in Model)
+            {
+                <tr>
+                    <td>@c.Name</td>
+                    <td>
+                        <a asp-action="Edit" asp-route-id="@c.Id">✏️ ویرایش</a> |
+                        <a asp-action="Delete" asp-route-id="@c.Id">🗑 حذف</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

@@ -1,0 +1,35 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<div class="login-page">
+    <div class="login-form">
+        <h2>ورود</h2>
+
+        @if (ViewBag.Error != null)
+        {
+            <div class="error">@ViewBag.Error</div>
+        }
+
+        <form method="post" action="/Account/Login">
+            <label>نام کاربری</label>
+            <input type="text" name="Username" placeholder="نام کاربری خود را وارد کنید" required />
+
+            <label>رمز عبور</label>
+            <input type="password" name="Password" placeholder="رمز عبور خود را وارد کنید" required />
+
+            <div class="role-row">
+                <label>
+                    <input type="radio" name="role" value="Customer" checked />
+                    کاربر
+                </label>
+                <label>
+                    <input type="radio" name="role" value="Admin" />
+                    ادمین
+                </label>
+            </div>
+
+            <button type="submit" class="primary-btn">ورود</button>
+        </form>
+    </div>
+</div>v>

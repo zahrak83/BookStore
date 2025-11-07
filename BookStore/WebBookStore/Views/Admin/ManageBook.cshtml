@@ -1,0 +1,29 @@
+﻿@model List<BookStore.Domain.Core.Dtos.BookDto>
+@{
+    Layout = "_Layout";
+}
+<div class="container admin-list">
+    <h2>کتاب‌ها</h2>
+    <a class="primary-btn" href="/Admin/AddBook">افزودن کتاب جدید</a>
+
+    <table class="admin-table">
+        <thead>
+            <tr><th>تصویر</th><th>عنوان</th><th>نویسنده</th><th>قیمت</th><th>عملیات</th></tr>
+        </thead>
+        <tbody>
+            @foreach (var b in Model)
+            {
+                <tr>
+                    <td><img src="@(b.Image?? "/images/book/book1.jpg")" alt="@b.Title" style="width:60px" /></td>
+                    <td>@b.Title</td>
+                    <td>@b.Author</td>
+                    <td>@String.Format("{0:N0}", b.Price ?? 0)</td>
+                    <td>
+                        <a href="/Admin/EditBook/@b.Id">ویرایش</a> |
+                        <a href="/Admin/DeleteBook/@b.Id" onclick="return confirm('آیا مطمئنید؟');">حذف</a>
+                    </td>
+                </tr>
+            }
+        </tbody>
+    </table>
+</div>

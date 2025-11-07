@@ -1,0 +1,41 @@
+﻿@model BookStore.Domain.Core.Entities.Book
+
+@{
+    Layout = "_Layout";
+}
+
+<section class="admin-form">
+    <h2>✏️ ویرایش کتاب</h2>
+
+    <form asp-action="EditBook" method="post" enctype="multipart/form-data">
+        <input type="hidden" name="Id" value="@Model.Id" />
+
+        <label>عنوان کتاب:</label>
+        <input type="text" name="Title" value="@Model.Title" required />
+
+        <label>خلاصه:</label>
+        <textarea name="Summary" rows="4">@Model.Summary</textarea>
+
+        <label>نویسنده:</label>
+        <input type="text" name="Author" value="@Model.Author" required />
+
+        <label>تاریخ انتشار:</label>
+        <input type="date" name="PublishDate" value="@Model.PublishDate.ToString("yyyy-MM-dd")" required />
+
+        <label>قیمت:</label>
+        <input type="number" name="Price" step="1000" value="@Model.Price" required />
+
+        <label>عکس جدید (اختیاری):</label>
+        <input type="file" name="ImageFile" accept="image/*" />
+
+        <label>دسته‌بندی:</label>
+        <select name="CategoryId">
+            @* از دیتابیس پر میشه *@
+            <option value="">انتخاب کنید...</option>
+        </select>
+
+        <div class="form-actions">
+            <button type="submit" class="btn-login">ویرایش</button>
+        </div>
+    </form>
+</section>

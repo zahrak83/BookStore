@@ -1,0 +1,62 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "01-Domain", "01-Domain", "{02EA681E-C7D8-13C7-8484-4AC65E1B71E8}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "02-Infrastructure", "02-Infrastructure", "{8D07436F-7B57-412B-B122-6E2021E6A053}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "03-EndPoint", "03-EndPoint", "{E094B3DD-1CE0-49EC-B7D7-3A28B74CEBE7}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore.Domain.Core", "BookStore.Domain.Core\BookStore.Domain.Core.csproj", "{EFCA4CB3-137D-4F08-9A8A-E0431736B696}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore.Domain.Service", "BookStore.Services.Core\BookStore.Domain.Service.csproj", "{31AF73F5-0AE4-4F8D-8DD4-9707A11C2D3F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore.Infrastructure.Database", "Infrastructure\BookStore.Infrastructure.Database.csproj", "{71CEBA0B-E31F-4207-8600-4D0CFC7B6AA8}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "WebBookStore", "WebBookStore\WebBookStore.csproj", "{8F7FB67C-90C9-4C7F-ABBF-0376C5DF0B84}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BookStore.Infrastructure.Repo", "BookStore.Infrastructure.Repo\BookStore.Infrastructure.Repo.csproj", "{ACFD2720-A8E3-4CF8-91BA-287F9B40497F}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{EFCA4CB3-137D-4F08-9A8A-E0431736B696}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{EFCA4CB3-137D-4F08-9A8A-E0431736B696}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{EFCA4CB3-137D-4F08-9A8A-E0431736B696}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{EFCA4CB3-137D-4F08-9A8A-E0431736B696}.Release|Any CPU.Build.0 = Release|Any CPU
+		{31AF73F5-0AE4-4F8D-8DD4-9707A11C2D3F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{31AF73F5-0AE4-4F8D-8DD4-9707A11C2D3F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{31AF73F5-0AE4-4F8D-8DD4-9707A11C2D3F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{31AF73F5-0AE4-4F8D-8DD4-9707A11C2D3F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{71CEBA0B-E31F-4207-8600-4D0CFC7B6AA8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{71CEBA0B-E31F-4207-8600-4D0CFC7B6AA8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{71CEBA0B-E31F-4207-8600-4D0CFC7B6AA8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{71CEBA0B-E31F-4207-8600-4D0CFC7B6AA8}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8F7FB67C-90C9-4C7F-ABBF-0376C5DF0B84}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8F7FB67C-90C9-4C7F-ABBF-0376C5DF0B84}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8F7FB67C-90C9-4C7F-ABBF-0376C5DF0B84}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8F7FB67C-90C9-4C7F-ABBF-0376C5DF0B84}.Release|Any CPU.Build.0 = Release|Any CPU
+		{ACFD2720-A8E3-4CF8-91BA-287F9B40497F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{ACFD2720-A8E3-4CF8-91BA-287F9B40497F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{ACFD2720-A8E3-4CF8-91BA-287F9B40497F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{ACFD2720-A8E3-4CF8-91BA-287F9B40497F}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{EFCA4CB3-137D-4F08-9A8A-E0431736B696} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{31AF73F5-0AE4-4F8D-8DD4-9707A11C2D3F} = {02EA681E-C7D8-13C7-8484-4AC65E1B71E8}
+		{71CEBA0B-E31F-4207-8600-4D0CFC7B6AA8} = {8D07436F-7B57-412B-B122-6E2021E6A053}
+		{8F7FB67C-90C9-4C7F-ABBF-0376C5DF0B84} = {E094B3DD-1CE0-49EC-B7D7-3A28B74CEBE7}
+		{ACFD2720-A8E3-4CF8-91BA-287F9B40497F} = {8D07436F-7B57-412B-B122-6E2021E6A053}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {C71F9820-77F8-41D1-8719-E7CDB74EEBEC}
+	EndGlobalSection
+EndGlobal

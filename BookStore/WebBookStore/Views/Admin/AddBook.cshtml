@@ -1,0 +1,40 @@
+﻿@{
+    Layout = "_Layout";
+}
+
+<section class="admin-form">
+    <h2>➕ افزودن کتاب جدید</h2>
+
+    <form asp-action="AddBook" method="post" enctype="multipart/form-data">
+        <label>عنوان کتاب:</label>
+        <input type="text" name="Title" required />
+
+        <label>خلاصه:</label>
+        <textarea name="Summary" rows="4"></textarea>
+
+        <label>نویسنده:</label>
+        <input type="text" name="Author" required />
+
+        <label>تاریخ انتشار:</label>
+        <input type="date" name="PublishDate" required />
+
+        <label>قیمت:</label>
+        <input type="number" name="Price" step="1000" required />
+
+        <label>عکس کتاب:</label>
+        <input type="file" name="ImageFile" accept="image/*" required />
+
+        <label>دسته‌بندی:</label>
+        <select name="CategoryId">
+           @foreach(var c in ViewBag.Categories)
+            {
+                <option value="@c.Id">@c.Name</option>
+            }
+
+        </select>
+
+        <div class="form-actions">
+            <button type="submit" class="btn-login">ثبت کتاب</button>
+        </div>
+    </form>
+</section>

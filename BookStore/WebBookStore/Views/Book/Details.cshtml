@@ -1,0 +1,22 @@
+﻿@model BookStore.Domain.Core.Dtos.BookDto
+@{
+    Layout = "_Layout";
+}
+
+<div class="container book-details">
+    <div class="top">
+        <img src="@(Model.Image ?? "/images/book/book1.jpg")" alt="@Model.Title" />
+        <div class="info">
+            <h1>@Model.Title</h1>
+            <p>نویسنده: @Model.Author</p>
+            <p>تاریخ نشر: @Model.PublishDate.ToString("yyyy/MM/dd")</p>
+            <p class="price">@String.Format("{0:N0}", Model.Price ?? 0) تومان</p>
+        </div>
+    </div>
+
+    <section class="summary">
+        <h3>خلاصه</h3>
+        <p>@Model.Summary</p>
+    </section>
+    <h1>به این صفحه دسترسی ندارید</h1>
+</div>
